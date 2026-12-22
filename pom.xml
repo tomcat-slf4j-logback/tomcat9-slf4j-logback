@@ -117,7 +117,7 @@
         <java.release.version>11</java.release.version>
 
         <!-- Config and Tomcat Versions -->
-        <config.version>2.0.1</config.version>
+        <config.version>2.1.0</config.version>
         <tomcat.version>9.0.125</tomcat.version>
 
         <!-- Config Logging Versions -->
