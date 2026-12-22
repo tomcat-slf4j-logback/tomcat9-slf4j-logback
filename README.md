@@ -4,8 +4,7 @@
 [![Documentation](https://img.shields.io/badge/Documentation-Available-blue)](https://tomcat-slf4j-logback.github.io/tomcat9-slf4j-logback/)
 [![Eclipse](https://img.shields.io/badge/license-Eclipse-blue.svg)](https://www.eclipse.org/legal/epl-v20.html)
 [![Project Stats](https://www.openhub.net/p/tomcat-slf4j-logback/widgets/project_thin_badge.gif)](https://www.openhub.net/p/tomcat-slf4j-logback)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
-
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
 
 Tomcat SLF4J Logback is a drop-in replacement for Tomcat JULI, allowing Tomcat's internal logging to use SLF4J and Logback. Logback Access is provided for convenience only.
 
